@@ -1,0 +1,4 @@
+Test Case,Expected Result,Observed Result,Status
+Normal Input,483 valid records accepted,483 records accepted,PASS
+Missing Input,Missing file rejected,Input dataset not found.,PASS
+Constraint Violation,Zero quantity rejected,Quantity must be greater than zero.,PASS
